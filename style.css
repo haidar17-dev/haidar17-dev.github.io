@@ -73,7 +73,7 @@ h3 { font-size: 17px; font-weight: 600; line-height: 1.4; }
 .btn {
     align-self: flex-start;
     display: block;
-    margin-top: 32px;
+    margin-top: 24px;
     padding: 12px 28px;
     background: var(--ink);
     color: var(--bg);
@@ -97,7 +97,8 @@ h1 { font-size: clamp(44px, 7.5vw, 112px); font-weight: 700; line-height: 1.1; l
 .links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
 .links a { font-size: 36px; text-underline-offset: 4px; text-decoration-color: var(--line); transition: transform 0.2s ease; }
 .links a:hover {transform: translateY(-5px); }
-.skills { margin-top: 28px; font-size: 16px; color: var(--muted); }
+.skills { margin-top: 28px; font-size: 30px; color: var(--muted); }
+.skills img {pointer-events: none; user-select: none; -webkit-user-drag: none;}
 
 /* Works */
 /* Tech stack */
